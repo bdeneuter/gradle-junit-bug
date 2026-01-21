@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.random_company.random_app.random_service.bussiness_logic.MyExternalBusinessEventFilterIntegrationTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-01-21T10:41:49.032Z" hostname="Bart-De-Neuter" time="0.016">
+  <properties/>
+  <testcase name="test()" classname="com.random_company.random_app.random_service.bussiness_logic.MyExternalBusinessEventFilterIntegrationTest" time="0.009"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

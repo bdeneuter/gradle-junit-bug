@@ -1,0 +1,7 @@
+.gradle/
+.idea/
+build/classes/
+build/generated/
+build/reports/
+build/test-results/test/binary/
+build/tmp/
